@@ -1,0 +1,11 @@
+Hello team,
+
+Please contact our project team:
+vaishnavi@example.com
+support@codealpha.tech
+jobs.python@gmail.com
+
+Repeated address: vaishnavi@example.com
+Invalid text: not-an-email
+
+Thank you!
